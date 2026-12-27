@@ -3,7 +3,7 @@
   "upload_type": "publication",
   "publication_type": "preprint",
   "publication_date": "2026-12-28",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "language": "eng",
   "creators": [
     {
@@ -15,7 +15,7 @@
       "orcid": "0009-0009-2486-2485"
     }
   ],
-  "description": "<p>For every bounded nonempty Lipschitz open set in Euclidean dimension d ≥ 2, the Dirichlet deficit and Neumann excess over the Weyl volume prediction each have normalized lower limit at least one eighth of the boundary area times the Weyl constant in dimension d − 1. This yields both strict high-frequency Pólya inequalities.</p><p>An averaged reflection identity gives both unsmoothed two-term Weyl laws under the assumption that the regular periodic billiard states have measure zero. This assumption holds almost surely for a family of small analytic perturbations and on a residual set of small ambient Lipschitz deformations. No unconditional second coefficient is claimed for an arbitrary fixed domain.</p><p>For the scaled Neumann resolvent trace at a fixed positive imaginary frequency shift, the normalized number of singular values above M has frequency limsup bounded by a constant times M to the power −3. The unit ball attains this exponent when frequency tends to infinity first. A pair of explicit integer counts shows how synchronized windows can obstruct scalar unsmoothing despite a smooth distribution of periods.</p>",
+  "description": "<p>For every bounded nonempty Lipschitz open set in Euclidean dimension d ≥ 2, the Dirichlet deficit and Neumann excess over the Weyl volume prediction each have normalized lower limit at least (1/4 − min{1/8, I_{d−1}/(2π)}) times the boundary area and the Weyl constant in dimension d − 1, where I_m = ∫_0^{π/2} cos^m t dt. This gives at least one eighth in all dimensions, strictly improves one eighth for every d ≥ 4, and tends to one quarter as d → ∞, yielding both strict high-frequency Pólya inequalities.</p><p>An averaged reflection identity gives both unsmoothed two-term Weyl laws under the assumption that the regular periodic billiard states have measure zero. This assumption holds almost surely for a family of small analytic perturbations and on a residual set of small ambient Lipschitz deformations. No unconditional second coefficient is claimed for an arbitrary fixed domain.</p><p>For the scaled Neumann resolvent trace at a fixed positive imaginary frequency shift, the normalized number of singular values above M has frequency limsup bounded by a constant times M to the power −3. The unit ball attains this exponent when frequency tends to infinity first. A pair of explicit integer counts shows how synchronized windows can obstruct scalar unsmoothing despite a smooth distribution of periods. Version 1.1.0 adds the dimension-dependent improvement for d ≥ 4, cites the companion periodic-billiard preprint, and includes a Stage-1 Lean 4 formalization archive covering the 53-theorem finite algebraic and spectral-tail core (continuum propagation and Weyl counting remain in the manuscript).</p>",
   "keywords": [
     "Weyl law",
     "Lipschitz domains",

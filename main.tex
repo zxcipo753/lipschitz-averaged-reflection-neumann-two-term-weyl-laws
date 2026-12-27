@@ -32,8 +32,12 @@
 \begin{abstract}
 On every nonempty bounded Lipschitz open set in $\mathbb R^d$, $d\ge2$,
 the Dirichlet deficit and the Neumann excess relative to the Weyl volume
-term have lower limit at least $c_{d-1}|\partial\Omega|/8$ after division
-by $R^{d-1}$, where $R$ is frequency and $c_j=|B^j|/(2\pi)^j$.
+term have lower limit at least $(1/4-\min\{1/8,I_{d-1}/(2\pi)\})\,c_{d-1}|\partial\Omega|$
+after division by $R^{d-1}$, where $R$ is frequency,
+$c_j=|B^j|/(2\pi)^j$, and $I_m=\int_0^{\pi/2}\cos^m t\,dt$. This gives
+at least $c_{d-1}|\partial\Omega|/8$ in all dimensions and strictly
+improves $1/8$ for every $d\ge4$, tending to the full quarter
+coefficient as $d\to\infty$.
 We prove specular reflection for the limiting densities of spectral
 ensembles. If the regular periodic states have measure zero, both
 unsmoothed counts have the signed boundary coefficient
@@ -69,19 +73,24 @@ uses unit speed and specular reflection.
 \subsection{The signs and the second coefficient}
 Write $N_B(R)$ for the number of frequencies at most $R$ under
 condition $B\in\{D,N\}$ and put $\epsilon_D=-1$, $\epsilon_N=1$.
-Our unconditional estimate (Theorem~\ref{thm:4}) gives
+Our unconditional estimate (Theorem~\ref{thm:4}) gives, with
+$I_m=\int_0^{\pi/2}\cos^m t\,dt$,
 \[
  \liminf_{R\to\infty}
  \epsilon_B\,\frac{N_B(R)-c_d|\Omega|R^d}{R^m}
+ \ \ge\ \Bigl(\frac14-\min\Bigl\{\frac18,\frac{I_m}{2\pi}\Bigr\}\Bigr)c_m|\Gamma|
  \ \ge\ \frac{c_m}{8}|\Gamma| .
 \]
 Thus both strict P\'olya inequalities hold at sufficiently high
 frequency on each fixed set, with either convention at a jump.
 No assertion about the low spectrum is intended. In fact the error
 about the signed quarter coefficient is bounded by an integral of
-the reciprocal least return time. The factor $1/8$ results from the
-absence, up to a null set, of periodic trajectories with fewer than
-four collisions.
+the reciprocal least return time. The universal factor $1/8$ results
+from the absence, up to a null set, of periodic trajectories with fewer
+than four collisions, while projecting closed flight polygons onto
+random axes yields the sharper error bound $I_m/(2\pi)$ for all
+$d\ge4$ (since $I_3=2/3<\pi/4$), driving the unconditional signed lower
+gain to $c_m|\Gamma|/4$ as $d\to\infty$.
 
 We call the condition that the union of all regular periodic states
 has zero $dx\,dv$ measure \emph{regular periodic nullity}.
@@ -116,6 +125,11 @@ an averaged reflection identity using only differentiation of the
 graph and an estimate for the dimension of large traces. In
 particular, the propagation and counting steps below require no
 external propagation theorem for rough billiards.
+
+Our companion preprint \cite{WPperiodic} also proves averaged reflection
+and the conditional two-term law on Lipschitz sets. Here we additionally
+bound the error without periodic nullity and prove the optimal cubic
+tail for the shifted Neumann trace.
 
 \subsection{Averaged reflection and spectral windows}
 
@@ -1414,16 +1428,19 @@ $\mathcal P_\Gamma$. With $d\lambda$ as in \S\ref{sec:7}, define
   =\frac{\pi}{(2\pi)^d}\int_{\mathcal P_\Gamma}\frac{d\lambda}{n(z)} .
 \end{equation}
 For either boundary condition and either endpoint convention,
+with $I_m=\int_0^{\pi/2}\cos^m t\,dt$,
 \begin{equation}\label{eq:42}
  \limsup_{R\to\infty}
  \left|\frac{N(R)-c_d|\Omega|R^d}{R^m}
                     -\epsilon\frac{c_m}{4}|\Gamma|\right|
-            \le \mathcal E\le \frac{c_m}{8}|\Gamma| .
+            \le \mathcal E\le c_m|\Gamma|\min\Bigl\{\frac18,\frac{I_m}{2\pi}\Bigr\} .
 \end{equation}
 Thus for all sufficiently large $R$ the Dirichlet count is strictly
 less than the volume term, and the Neumann count strictly greater,
 with lower limit of the respective signed gains divided by $R^m$
-at least $c_m |\Gamma|/8$. This statement has no periodicity hypothesis.
+at least $(1/4-\min\{1/8,I_m/(2\pi)\})\,c_m |\Gamma|$ (strictly
+exceeding $c_m|\Gamma|/8$ for every $d\ge4$, since $I_3=2/3<\pi/4$,
+and tending to $c_m|\Gamma|/4$ as $d\to\infty$). This statement has no periodicity hypothesis.
 In dimension two the signed physical-shift integral has the bound
 \begin{equation}\label{eq:43}
  \limsup_{R\to\infty}
@@ -1613,6 +1630,31 @@ Lebesgue measure has magnitude at most
 $\pi\sum_{j\ge1}e^{-jT}=\pi/(e^T-1)$, by positivity and total mass
 on one period. Apply \eqref{eq:46} and pass to the full domain as above to give
 \eqref{eq:43}. This proves Theorem~\ref{thm:4}.
+
+\paragraph{A dimension-dependent improvement.}
+Put $I_m=\int_0^{\pi/2}\cos^m t\,dt$. In \eqref{eq:42} one has
+\[
+ \mathcal E\le c_m|\Gamma|\min\{1/8,I_m/(2\pi)\}.
+\]
+Indeed, on a closed polygon the sum of the unit flight directions
+weighted by the positive flight lengths is zero. Their projections onto
+almost every axis therefore have both signs and at least two cyclic sign changes.
+For a uniformly random axis two successive directions at angle $\theta$
+give opposite signs with probability $\theta/\pi$, by rotation in their
+span, with the endpoint cases immediate. At a reflection
+$\theta=2\arcsin c$, where $c=|\nu\cdot v|$. Thus the sum of $\arcsin c$
+over a period is at least $\pi$. Average on each period class using
+invariance of $\lambda$ and sum to obtain
+\[
+ \int_{\mathcal P_\Gamma}\frac{d\lambda}{n}
+ \le \frac1\pi\int_\Sigma\arcsin c\,d\lambda .
+\]
+Here $\Sigma$ is the outgoing section. At each point the projected flux
+is uniform on the unit tangential ball, so the fraction with
+$\arcsin c>t$ is $\cos^m t$ for $0<t<\pi/2$. Integrating in $t$ and
+using \eqref{eq:41} proves the bound. For $d\ge4$ we have
+$I_m\le I_3=2/3<\pi/4$, giving a signed lower gain of at least
+$(1/4-I_m/(2\pi))c_m|\Gamma|$ under both cutoff conventions.
 
 \section{A criterion in terms of the distribution of normals}\label{sec:13}
 
@@ -4031,5 +4073,10 @@ value problem, and periodic billiards}, Math. USSR-Izv.
 P.~Wu and Q.~Peng, \emph{The boundary term in the sharp Weyl count
 on rough Euclidean domains}, preprint (2026).
 \href{https://github.com/zxcipo753/rough-euclidean-weyl-boundary-term}{Manuscript and companion code}.
+
+\bibitem{WPperiodic}
+P.~Wu and Q.~Peng, \emph{Periodic billiards of class $C^{2,1}$ in all
+dimensions and unconditional two-term Weyl laws for inverse-normal
+rough walls}, preprint (2026). \DOI{10.5281/zenodo.25691594}.
 \end{thebibliography}
 \end{document}
